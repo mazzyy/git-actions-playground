@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### A Thanksgiving title\n\n![Meme](https://i.redd.it/0z8zb0y3h34i1.png)\n\n[View on Reddit](https://redd.it/1y6lo9g)"
+"### i think iv figured out  why we always find dinosaurs in theses funky positions\n\n![Meme](https://i.redd.it/4qkvbsexq84i1.png)\n\n[View on Reddit](https://redd.it/1y77f4b)"
