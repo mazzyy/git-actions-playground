@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### so yeah it happens\n\n![Meme](https://i.redd.it/odc0etdxic6i1.gif)\n\n[View on Reddit](https://redd.it/1yfyqmm)"
+"### Now I just need to figure out how to launder my first million\n\n![Meme](https://i.redd.it/m7qg5yxczd6i1.png)\n\n[View on Reddit](https://redd.it/1yg5wgr)"
