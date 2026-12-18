@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### me_irl\n\n![Meme](https://i.redd.it/ts6lobpufu7i1.png)\n\n[View on Reddit](https://redd.it/1ylzw8p)"
+"### Narnia fans must be so happy\n\n![Meme](https://i.redd.it/nmraee1on48i1.png)\n\n[View on Reddit](https://redd.it/1yn3jn2)"
