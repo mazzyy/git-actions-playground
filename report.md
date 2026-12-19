@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Narnia fans must be so happy\n\n![Meme](https://i.redd.it/nmraee1on48i1.png)\n\n[View on Reddit](https://redd.it/1yn3jn2)"
+"### i don't like it\n\n![Meme](https://i.redd.it/jl9r4dp6xg8i1.gif)\n\n[View on Reddit](https://redd.it/1yohzka)"
