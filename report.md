@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Cosplay fans logic.\n\n![Meme](https://i.redd.it/fdaz77z5wh8i1.png)\n\n[View on Reddit](https://redd.it/1yokxqd)"
+"### me_irl\n\n![Meme](https://i.redd.it/gm7pqrl06o8i1.png)\n\n[View on Reddit](https://redd.it/1yp9eaf)"
