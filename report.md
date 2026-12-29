@@ -1,4 +1,4 @@
 # Daily Meme Report
 
 ## Meme of the Day
-"### Stalin meme\n\n![Meme](https://i.redd.it/ceja8j782bai1.png)\n\n[View on Reddit](https://redd.it/1yvm48k)"
+"### what's going on recently\n\n![Meme](https://i.redd.it/dbgf7fqvucai1.png)\n\n[View on Reddit](https://redd.it/1yvv49c)"
